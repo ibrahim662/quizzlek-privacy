@@ -3,11 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>سياسة الخصوصية — كويزلك | QuizzLek</title>
+<title>سياسة الخصوصية وحذف الحساب — كويزلك | QuizzLek</title>
 <style>
 :root{color-scheme:light dark}
-body{font-family:system-ui,"Segoe UI",Tahoma,sans-serif;line-height:1.8;max-width:42rem;margin:0 auto;padding:1.25rem}
-h1{font-size:1.5rem}h2{font-size:1.15rem;margin-top:2rem}
+body{font-family:system-ui,"Segoe UI",Tahoma,sans-serif;line-height:1.8;max-width:42rem;margin:0 auto;padding:1.25rem;overflow-wrap:break-word}
+h1{font-size:1.5rem}h2{font-size:1.15rem;margin-top:2rem}h3{font-size:1rem}li{margin:.35rem 0}
+.brief{border:1px solid #0f766e;border-radius:1rem;padding:.25rem 1.25rem;margin:1.5rem 0;background:#0f766e14}.brief h2{margin-top:1rem}
 hr{margin:3rem 0;opacity:.3}
 a{color:#0f766e}@media(prefers-color-scheme:dark){a{color:#5eead4}}
 </style>
@@ -15,48 +16,305 @@ a{color:#0f766e}@media(prefers-color-scheme:dark){a{color:#5eead4}}
 <body>
 <p><a href="#fr" lang="fr">Français ↓</a></p>
 <h1>سياسة الخصوصية — كويزلك (QuizzLek)</h1>
-<p>آخر تحديث: 30 ديسمبر 2026</p>
-<p>كويزلك لعبة أسئلة وأجوبة من تطوير IBRGSX (معرّف التطبيق <bdi><code>com.quizzlek.app</code></bdi>). تُلعب كاملة دون إنترنت.</p>
-<h2>ما نجمعه</h2>
-<p>لا نطلب منك بريدًا ولا حسابًا، وليس في التطبيق إشهارات. نستعمل خدمات Google Firebase (تعالج Google هذه المعطيات، وقد يكون ذلك خارج الجزائر):</p>
+<p>آخر تحديث: 31 ديسمبر 2026</p>
+<div class="brief">
+<h2>باختصار</h2>
 <ul>
-<li><strong>الإشعارات</strong> (مفعّلة، ويمكن إيقافها من «التذكيرات»): رمز إشعارات ومعرّف تثبيت، لإرسال رسائل اللعبة إلى هاتفك.</li>
-<li><strong>تقارير الأعطال</strong> (تُرسل دائمًا): عند تعطّل التطبيق، تُرسل تفاصيل العطل ومعلومات عن الجهاز، بمعرّف عشوائي دون اسمك، لإصلاحه. ويُرسل أيضًا عند تشغيل التطبيق سجل تقني قصير (معرّف التثبيت ومعلومات عن التطبيق والجهاز) لمعرفة نسبة التشغيلات التي تتعطّل.</li>
-<li><strong>الإحصائيات</strong> (مطفأة، ولا تُرسل إلا إذا شغّلتها من «الخصوصية»): استعمالك للتطبيق ومعلومات عن الجهاز، بمعرّف عشوائي دون اسمك، لتحسين اللعبة.</li>
-</ul>
-<p>إيقاف زر الإحصائيات يوقف إرسالها ويجدّد معرّفها. تحتفظ Google بهذه المعطيات لمدة محدودة حسب <a href="https://firebase.google.com/support/privacy">سياسة Firebase</a>. لطلب الحذف راسلنا.</p>
-<h2>ما يبقى في هاتفك</h2>
-<p>ما تكتبه (الاسم، اسم المستخدم، الولاية) وتقدّمك في اللعبة وإعداداتك وملاحظاتك تُحفظ في هاتفك فقط. لا تصل إلينا. حذف التطبيق، أو مسح بياناته من إعدادات الهاتف، يمحوها.</p>
-<h2>الصلاحيات</h2>
+<li><strong>تلعب دون حساب ودون إنترنت.</strong> الحساب اختياري.
+</li>
+<li><strong>ماذا نحفظ إذا دخلت بحساب Google؟</strong> اسم حسابك وبريده ورابط صورته، واسمك في اللعبة وولايتك وكيف نخاطبك وتقدّمك.
+</li>
+<li><strong>لماذا؟</strong> لنعرف حسابك، وليعود تقدّمك إذا غيّرت هاتفك.
+</li>
+<li><strong>كلمة سرّ Google لا تصلنا أبدًا.</strong> تكتبها عند Google فقط. ولا يمكننا قراءة رسائلك ولا الدخول إلى حسابك في Google.
+</li>
+<li><strong>لا نبيع بياناتك. ولا توجد إشهارات في اللعبة اليوم.</strong>
+</li>
+<li><strong>إذا حدث خلل</strong>، يرسل التطبيق تقريرًا تقنيًا دون اسمك لنصلحه.
+</li>
+<li><strong>تريد حذف كل شيء؟</strong> من الإعدادات، أو برسالة إلينا. <a href="#delete">هذه هي الخطوات</a>.
+</li></ul>
+</div>
+<p>كويزلك لعبة أسئلة وأجوبة من تطوير IBRGSX (اسمها التقني <bdi><code>com.quizzlek.app</code></bdi>). فيما يلي التفاصيل، مع شرح الكلمات التقنية.</p>
+<h2>إذا لعبت دون حساب</h2>
+<p>يبقى هذا في هاتفك، ولا يصلنا:</p>
 <ul>
-<li><strong>الإنترنت:</strong> لخدمات Firebase المذكورة.</li>
-<li><strong>الإشعارات:</strong> للتذكير باللعب، ويمكنك رفضها أو إيقافها في أي وقت.</li>
-<li><strong>بدء التشغيل:</strong> لإعادة برمجة التذكير بعد إعادة تشغيل الهاتف.</li>
-<li><strong>الاهتزاز:</strong> للتفاعل أثناء اللعب.</li>
-</ul>
-<h2>الأطفال</h2>
+<li>اسمك واسم المستخدم وولايتك؛
+</li>
+<li>كيف نخاطبك: بالمذكر أو بالمؤنث؛
+</li>
+<li>تقدّمك وإعداداتك وملاحظاتك.
+</li></ul>
+<p>لا يُرسل إلا ما تجده في <a href="#services">الإشعارات والأعطال والإحصائيات</a>.</p>
+<h2>إذا دخلت بحساب Google</h2>
+<p>الدخول اختياري. فائدته أن تجد تقدّمك في هاتف آخر.</p>
+<h3>معلومات الدخول</h3>
+<p>نستعمل Firebase، وهي خدمة من Google تتكفّل بالدخول بدلًا منا. تحفظ لنا:</p>
+<ul>
+<li>اسم حسابك في Google وبريده ورابط صورته، ورقمه لدى Google؛
+</li>
+<li><strong>معرّفًا:</strong> رقم خاص بحسابك في اللعبة، نميّز به حسابك عن غيره. ليس كلمة سرّ؛
+</li>
+<li>تاريخ إنشاء الحساب وتاريخ آخر دخول.
+</li></ul>
+<p>لحماية الدخول، تسجّل Firebase أيضًا نوع هاتفك و<strong>عنوان IP</strong>.</p>
+<p><strong>ما هو عنوان IP؟</strong> رقم يعطيه مزوّد الإنترنت لاتصالك، حتى تصل إليك الصفحات التي تطلبها. يراه كل موقع أو تطبيق تتصل به، وهذا عادي. لا يفتح حسابك ولا هاتفك، ولا يكشف كلمة سرّك.</p>
+<p><strong>دخلت بحساب ثم قلت إنه ليس الحساب الصحيح؟</strong> أو توقّف الدخول قبل أن يُربط الحساب باللعبة؟ تبقى معلومات الدخول (الاسم والبريد ورابط الصورة) لدى Firebase حتى نحذفها. <a href="mailto:3labalekofficiel@gmail.com?subject=QuizzLek%20-%20Delete%20account">اكتب إلينا</a> من بريد ذلك الحساب، ونحذفها <a href="#delete">بالخطوات نفسها</a>.</p>
+<h3>تقدّمك</h3>
+<p>نحفظ نسخة منه في خادمنا. الخادم حاسوب على الإنترنت يحفظ البيانات. في النسخة:</p>
+<ul>
+<li>الاسم واسم المستخدم والولاية كما كتبتها في اللعبة؛
+</li>
+<li><strong>كيف نخاطبك، بالمذكر أو بالمؤنث</strong>. نستعمل ذلك فقط لنكتب لك «العب» أو «العبي»؛
+</li>
+<li>المراحل والنجوم والنقاط والدورو وحركاته والجوكرات والشارات والصور الرمزية والإطارات ولون الخلفية، وتاريخ بدايتك في اللعبة؛
+</li>
+<li>الأسئلة التي رأيتها والتي أخطأت فيها، ونتائجك، وأيام لعبك.
+</li></ul>
+<p><strong>لا يحفظ خادمنا</strong> اسم حسابك في Google ولا بريده ولا رابط صورته ولا رقمه لدى Google. تصله هذه الأربعة مع كل طلب، داخل بطاقة دخول مؤقتة من Google تثبت أنك صاحب الحساب. يتحقق منها، ولا يحفظ إلا معرّف حسابك في اللعبة.</p>
+<p>إعداداتك وملاحظاتك لا تُرسل إليه.</p>
+<h3>صورتك في Google (اختيارية)</h3>
+<p>يمكنك أن تختارها صورةً لك في اللعبة. تنزل من Google إلى هاتفك عندما تفتح صفحة الصور، أو عند الدخول أو فتح اللعبة إذا كنت قد اخترتها. وتراها وحدك. لا نرسل الصورة إلى خادمنا؛ يحفظ فقط أنك اخترتها.</p>
+<h3>من يرى هذه البيانات؟</h3>
+<p>لا يراها اللاعبون الآخرون. ويستطيع القائمون على اللعبة الاطلاع عليها، لتشغيل اللعبة أو للرد على طلبك.</p>
+<h2 id="services">الإشعارات والأعطال والإحصائيات</h2>
+<p>هذه خدمات من Firebase أيضًا، وتعمل بحساب أو دونه. تستعمل <strong>معرّف تثبيت</strong>: رمز عشوائي لنسخة اللعبة في هاتفك، لا يحمل اسمك.</p>
+<ul>
+<li><strong>الإشعارات</strong> (مفعّلة، وتوقفها من «التذكيرات»): نستعمل رمزًا يوصل رسائل اللعبة إلى هاتفك.
+</li>
+<li><strong>تقارير الأعطال</strong> (تُرسل دائمًا): إذا توقّف التطبيق أو أخطأ، ترسل أداة اسمها Crashlytics ما حدث ونوع هاتفك وحالته، دون اسمك، لنصلح الخلل. وعند فتح اللعبة يُرسل سجل تقني قصير: معرّف التثبيت، ومعلومات عن التطبيق والهاتف. نعرف به كم مرة يتعطّل التطبيق.
+</li>
+<li><strong>الإحصائيات</strong> (مطفأة، ولا تعمل إلا إذا شغّلتها من «الخصوصية»): أداة اسمها Google Analytics تبيّن لنا كيف تُستعمل اللعبة، لنحسّنها. ترسل استعمالك للتطبيق ومعلومات عن هاتفك، ومنطقتك التقريبية. تُقدَّر المنطقة من عنوان IP، لا من GPS. لا ترتبط باسمك ولا بحسابك. وإذا أطفأتها، يتوقف الإرسال ويتغيّر رمزها.
+</li></ul>
+<h2>أين توجد البيانات؟</h2>
+<p>لا نعطي بياناتك لأحد ليستعملها لمصلحته. تعمل لأجلنا شركتان، وأجهزتهما خارج الجزائر:</p>
+<ul>
+<li><strong>Google (Firebase):</strong> معلومات الدخول في الولايات المتحدة، والخدمات الأخرى في مراكز Google حول العالم. <a href="https://firebase.google.com/support/privacy">سياسة Firebase</a>.
+</li>
+<li><strong>Cloudflare:</strong> تشغّل خادمنا. أُنشئت قاعدة بيانات التقدّم في أوروبا الغربية. <a href="https://www.cloudflare.com/privacypolicy/">سياسة Cloudflare</a>.
+</li></ul>
+<p>يرى خادمنا عنوان IP لحظة الاتصال، ليوقف من يرسل طلبات كثيرة جدًا. ولا نسجّله.</p>
+<p><strong>كيف نحميها؟</strong> تنتقل البيانات مشفّرة، أي أن من يعترضها في الطريق لا يستطيع قراءتها. ولا يعطي خادمنا التقدّم إلا لمن دخل بالحساب نفسه.</p>
+<h2>كم تبقى؟</h2>
+<ul>
+<li><strong>فترة التجربة (Alpha):</strong> التقدّم المحفوظ على خادم التجربة نمسحه عند إطلاق اللعبة.
+</li>
+<li><strong>التقدّم في خادمنا:</strong> حتى تحذفه. ثم يبقى 7 أيام في نسخة احتياطية لدى Cloudflare، ويزول.
+</li>
+<li><strong>معلومات الدخول:</strong> حتى حذف الحساب. ثم تزيلها Google، ومن نسخها الاحتياطية أيضًا، خلال 180 يومًا. أما عناوين IP المسجّلة فتبقى بضعة أسابيع.
+</li>
+<li><strong>علامة الحذف:</strong> تبقى بعد الحذف دون مدة محددة. فيها معرّف الحساب، ووقت آخر حذف، وعدد مرات الحذف، وعدّاد لمرات الحفظ والحذف، ويوم آخر حفظ وعدد مرات الحفظ فيه. ليس فيها اسم ولا بريد ولا تقدّم. تمنع هاتفًا قديمًا من إعادة ما حذفته، وتحمي الخادم من كثرة الطلبات.
+</li>
+<li><strong>تقارير الأعطال:</strong> 90 يومًا، ثم تبدأ Google حذفها.
+</li>
+<li><strong>معرّف التثبيت:</strong> حتى نطلب من Google حذفه، ثم يزول خلال 180 يومًا.
+</li>
+<li><strong>الإحصائيات:</strong> تبقى التفاصيل شهرين. وقد تبقى بعدها أرقام إجمالية لا تخص لاعبًا بعينه.
+</li>
+<li><strong>في هاتفك:</strong> حتى تحذف بياناتك أو التطبيق. وإذا كنت تلعب ضيفًا ونبّهك التطبيق عند الدخول، فقد يُمحى تقدّمك إذا غبت أكثر من 30 يومًا.
+</li></ul>
+<h2 id="delete">حذف حساب كويزلك (QuizzLek) وبياناته</h2>
+<p>نحذف حسابك في كويزلك فقط. حسابك في Google لا يتأثر.</p>
+<h3>من التطبيق</h3>
+<ol>
+<li>افتح الإعدادات، ثم «الخصوصية».
+</li>
+<li>اضغط «احذف بياناتي» (بالدارجة: «امسح بياناتي»).
+</li>
+<li>إذا كنت داخلًا بحساب Google، أكّد بالحساب نفسه. يلزم اتصال بالإنترنت.
+</li></ol>
+<p>إذا كنت داخلًا بحسابك، يُحذف تقدّمك من خادمنا، وحسابك من Firebase، وبياناتك من هاتفك. أما إذا خرجت من الحساب، فلا يحذف الزر إلا ما في هاتفك: ادخل بالحساب أولًا، أو اطلب الحذف بالبريد. وإذا لم ينجح الحذف، يخبرك التطبيق لتعيد المحاولة.</p>
+<p>إذا جرّبت نسخة تجريبية أخرى من اللعبة بالحساب نفسه، فاطلب الحذف بالبريد: لكل نسخة خادمها، والزر يصل إلى خادم نسختك فقط.</p>
+<h3>دون التطبيق، بالبريد</h3>
+<p>لا تحتاج إلى التطبيق ولا إلى إعادة تثبيته.</p>
+<ol>
+<li>اكتب إلى <a href="mailto:3labalekofficiel@gmail.com?subject=QuizzLek%20-%20Delete%20account">3labalekofficiel@gmail.com</a> <strong>من بريد حساب Google الذي تلعب به</strong>. عنوان الرسالة: «QuizzLek - Delete account».
+</li>
+<li>نرسل رسالة تأكيد إلى البريد نفسه. أجب عنها، حتى لا يحذف غيرُك حسابك.
+</li>
+<li>نحذف الحساب خلال 30 يومًا من جوابك، ونخبرك.
+</li></ol>
+<p>لن نطلب منك كلمة سرّ ولا وثيقة هوية. لا ترسلها لأحد.</p>
+<p><strong>تريد حذف التقدّم فقط؟</strong> اكتب ذلك في رسالتك، فنُبقي معلومات الدخول.</p>
+<h3>ماذا يُحذف وماذا يبقى؟</h3>
+<ul>
+<li><strong>يُحذف:</strong> معلومات الدخول، وكل ما في نسخة التقدّم: الاسم واسم المستخدم والولاية وكيف نخاطبك والباقي.
+</li>
+<li><strong>يبقى:</strong> علامة الحذف، والنسخ الاحتياطية للمدد المذكورة أعلاه.
+</li>
+<li><strong>لا يمكننا إيجاده:</strong> تقارير الأعطال والإحصائيات المرسلة من قبل. لا ترتبط بحسابك، فلا نعرف ما يخصك منها. تزول بانتهاء مدتها.
+</li>
+<li><strong>إذا طلبت بالبريد:</strong> ما في هاتفك تحذفه أنت، بحذف التطبيق أو بزر «احذف بياناتي».
+</li></ul>
+<h2>حقوقك</h2>
+<p>يمكنك أن تطلب بالبريد نفسه أن ترى بيانات حسابك أو نصحّحها أو نحذفها.</p>
+<h2>ما يطلبه التطبيق من هاتفك</h2>
+<ul>
+<li><strong>الإنترنت:</strong> للخدمات المذكورة أعلاه.
+</li>
+<li><strong>الإشعارات:</strong> للتذكير باللعب. يمكنك رفضها أو إيقافها في أي وقت.
+</li>
+<li><strong>العمل عند تشغيل الهاتف:</strong> ليعود التذكير بعد إعادة التشغيل.
+</li>
+<li><strong>الاهتزاز:</strong> للتفاعل أثناء اللعب.
+</li></ul>
+<h2>العمر</h2>
 <p>التطبيق موجّه لمن عمرهم 13 سنة فما فوق.</p>
-<h2>التغييرات</h2>
-<p>إذا أضفنا حسابات أو لعبًا عبر الإنترنت أو إشهارات أو مشتريات، سنحدّث هذه السياسة قبل نشر تلك النسخة.</p>
-<h2>التواصل</h2>
-<p><a href="mailto:3labalekofficiel@gmail.com">3labalekofficiel@gmail.com</a></p>
+<h2>إذا تغيّر شيء</h2>
+<p>قبل أن نضيف لعبًا عبر الإنترنت أو ترتيبًا أو إشهارات أو مشتريات، نحدّث هذه الصفحة.</p>
+<h2>عندك سؤال؟</h2>
+<p>راسل IBRGSX: <a href="mailto:3labalekofficiel@gmail.com">3labalekofficiel@gmail.com</a></p>
 <hr>
 <section id="fr" lang="fr" dir="ltr">
 <h1>Politique de confidentialité — QuizzLek</h1>
-<p>Dernière mise à jour : 30 décembre 2026</p>
-<p>QuizzLek est un jeu de questions développé par IBRGSX (<bdi><code>com.quizzlek.app</code></bdi>). Il se joue entièrement sans Internet.</p>
-<p><strong>Données collectées :</strong> ni e-mail ni compte ne sont demandés, et il n'y a pas de publicité. L'application utilise Google Firebase (Google traite ces données, éventuellement hors d'Algérie) :</p>
+<p>Dernière mise à jour : 31 décembre 2026</p>
+<div class="brief">
+<h2>En bref</h2>
 <ul>
-<li><strong>Notifications</strong> (activées, désactivables dans « Rappels ») : un jeton de notification et un identifiant d'installation, pour envoyer les messages du jeu.</li>
-<li><strong>Rapports de plantage</strong> (toujours envoyés) : détails du plantage et informations sur l'appareil, liés à un identifiant aléatoire sans votre nom, pour corriger l'application. Au lancement, un court relevé technique (identifiant d'installation, informations sur l'application et l'appareil) est aussi envoyé pour mesurer la fréquence des plantages.</li>
-<li><strong>Statistiques</strong> (désactivées, envoyées seulement si vous les activez dans « Confidentialité ») : utilisation de l'application et informations sur l'appareil, liées à un identifiant aléatoire sans votre nom, pour améliorer le jeu.</li>
-</ul>
-<p>Désactiver les statistiques arrête leur envoi et réinitialise leur identifiant. Google conserve ces données pour une durée limitée, selon la <a href="https://firebase.google.com/support/privacy">politique de Firebase</a>. Écrivez-nous pour demander leur suppression.</p>
-<p><strong>Données sur votre téléphone :</strong> les informations que vous saisissez (nom, pseudo, wilaya), votre progression, vos réglages et vos remarques restent uniquement sur votre téléphone. Désinstaller l'application, ou effacer ses données, les supprime.</p>
-<p><strong>Autorisations :</strong> Internet (services Firebase), notifications (rappels, désactivables à tout moment), démarrage du téléphone (reprogrammer les rappels), vibreur.</p>
-<p><strong>Âge :</strong> l'application s'adresse aux personnes de 13 ans et plus.</p>
-<p><strong>Modifications :</strong> avant d'ajouter des comptes, le jeu en ligne, des publicités ou des achats, nous mettrons cette politique à jour.</p>
-<p><strong>Contact :</strong> <a href="mailto:3labalekofficiel@gmail.com">3labalekofficiel@gmail.com</a></p>
+<li><strong>Vous jouez sans compte et sans Internet.</strong> Le compte est facultatif.
+</li>
+<li><strong>Que gardons-nous si vous vous connectez avec Google ?</strong> Le nom, l'e-mail et le lien de la photo de ce compte, ainsi que votre nom dans le jeu, votre wilaya, la façon de vous parler et votre progression.
+</li>
+<li><strong>Pourquoi ?</strong> Pour reconnaître votre compte et vous rendre votre progression si vous changez de téléphone.
+</li>
+<li><strong>Nous ne recevons jamais votre mot de passe Google.</strong> Vous le tapez uniquement chez Google. Nous ne pouvons ni lire vos messages, ni entrer dans votre compte Google.
+</li>
+<li><strong>Nous ne vendons pas vos données. Le jeu n'a pas de publicité aujourd'hui.</strong>
+</li>
+<li><strong>En cas de panne</strong>, l'application envoie un rapport technique sans votre nom, pour que nous la réparions.
+</li>
+<li><strong>Vous voulez tout supprimer ?</strong> Dans les paramètres, ou en nous écrivant. <a href="#supprimer">Voici les étapes</a>.
+</li></ul>
+</div>
+<p>QuizzLek est un jeu de questions développé par IBRGSX (nom technique : <bdi><code>com.quizzlek.app</code></bdi>). Voici les détails, avec les mots techniques expliqués.</p>
+<h2>Si vous jouez sans compte</h2>
+<p>Ceci reste sur votre téléphone et ne nous parvient pas :</p>
+<ul>
+<li>votre nom, votre pseudo et votre wilaya ;
+</li>
+<li>la façon de vous parler : au masculin ou au féminin ;
+</li>
+<li>votre progression, vos réglages et vos remarques.
+</li></ul>
+<p>Seul est envoyé ce qui est décrit dans <a href="#services-fr">Notifications, pannes et statistiques</a>.</p>
+<h2>Si vous vous connectez avec Google</h2>
+<p>C'est facultatif. Le compte sert à retrouver votre progression sur un autre téléphone.</p>
+<h3>Les informations de connexion</h3>
+<p>Nous utilisons Firebase, un service de Google qui gère la connexion à notre place. Il garde pour nous :</p>
+<ul>
+<li>le nom, l'e-mail et le lien de la photo de votre compte Google, et son numéro chez Google ;
+</li>
+<li>un <strong>identifiant</strong> : un numéro propre à votre compte dans le jeu, qui le distingue des autres. Ce n'est pas un mot de passe ;
+</li>
+<li>la date de création du compte et celle de la dernière connexion.
+</li></ul>
+<p>Pour protéger la connexion, Firebase enregistre aussi le type de téléphone et l'<strong>adresse IP</strong>.</p>
+<p><strong>Qu'est-ce qu'une adresse IP ?</strong> Un numéro que votre fournisseur d'accès donne à votre connexion, pour que les pages demandées vous parviennent. Chaque site ou application que vous contactez la voit, c'est normal. Elle n'ouvre ni votre compte, ni votre téléphone, et ne révèle pas votre mot de passe.</p>
+<p><strong>Vous vous êtes connecté, puis avez dit que ce n'était pas le bon compte ?</strong> Ou la connexion s'est arrêtée avant que le compte soit lié au jeu ? Les informations de connexion (nom, e-mail et lien de la photo) restent chez Firebase jusqu'à ce que nous les supprimions. <a href="mailto:3labalekofficiel@gmail.com?subject=QuizzLek%20-%20Delete%20account">Écrivez-nous</a> depuis l'adresse de ce compte, et nous les supprimons en suivant <a href="#supprimer">les mêmes étapes</a>.</p>
+<h3>Votre progression</h3>
+<p>Nous en gardons une copie sur notre serveur, un ordinateur sur Internet qui conserve les données. Elle contient :</p>
+<ul>
+<li>le nom, le pseudo et la wilaya saisis dans le jeu ;
+</li>
+<li><strong>la façon de vous parler, au masculin ou au féminin</strong>, utilisée uniquement pour accorder les textes ;
+</li>
+<li>étapes, étoiles, points, douros et leurs mouvements, jokers, badges, avatars, cadres et couleur de fond, et la date de vos débuts dans le jeu ;
+</li>
+<li>les questions vues et celles ratées, vos résultats et vos jours de jeu.
+</li></ul>
+<p><strong>Notre serveur ne garde pas</strong> le nom, l'e-mail, le lien de la photo ni le numéro Google de votre compte. Il les reçoit à chaque demande, dans un laissez-passer temporaire de Google qui prouve que le compte est à vous. Il le vérifie et n'en garde que l'identifiant de votre compte dans le jeu.</p>
+<p>Vos réglages et vos remarques ne lui sont pas envoyés.</p>
+<h3>Votre photo Google (facultative)</h3>
+<p>Vous pouvez la choisir comme image dans le jeu. Elle est téléchargée de Google vers votre téléphone quand vous ouvrez la page des avatars, ou à la connexion et à l'ouverture du jeu si vous l'avez choisie. Vous seul la voyez. Nous n'envoyons pas la photo à notre serveur, qui garde seulement le fait que vous l'avez choisie.</p>
+<h3>Qui voit ces données ?</h3>
+<p>Pas les autres joueurs. Les responsables du jeu peuvent y accéder, pour faire fonctionner le jeu ou répondre à votre demande.</p>
+<h2 id="services-fr">Notifications, pannes et statistiques</h2>
+<p>Ces services viennent aussi de Firebase et fonctionnent avec ou sans compte. Ils utilisent un <strong>identifiant d'installation</strong> : un code au hasard pour la copie du jeu sur votre téléphone, sans votre nom.</p>
+<ul>
+<li><strong>Notifications</strong> (activées, à couper dans « Rappels ») : un code permet aux messages du jeu d'arriver sur votre téléphone.
+</li>
+<li><strong>Rapports de panne</strong> (toujours envoyés) : si l'application s'arrête ou rencontre une erreur, un outil nommé Crashlytics envoie ce qui s'est passé, le type et l'état du téléphone, sans votre nom, pour que nous réparions. À l'ouverture du jeu, un court relevé technique est envoyé : identifiant d'installation, informations sur l'application et le téléphone. Il nous dit combien de fois l'application tombe en panne.
+</li>
+<li><strong>Statistiques</strong> (coupées, sauf si vous les activez dans « Confidentialité ») : un outil nommé Google Analytics nous montre comment le jeu est utilisé, pour l'améliorer. Il envoie votre utilisation de l'application, des informations sur le téléphone et votre région approximative. Elle est estimée à partir de l'adresse IP, pas du GPS. Rien n'est lié à votre nom ni à votre compte. Si vous les coupez, l'envoi s'arrête et leur code change.
+</li></ul>
+<h2>Où sont les données ?</h2>
+<p>Nous ne donnons vos données à personne pour son propre usage. Deux sociétés travaillent pour nous, avec des machines hors d'Algérie :</p>
+<ul>
+<li><strong>Google (Firebase) :</strong> les informations de connexion aux États-Unis, les autres services dans les centres de Google dans le monde. <a href="https://firebase.google.com/support/privacy">Politique de Firebase</a>.
+</li>
+<li><strong>Cloudflare :</strong> fait fonctionner notre serveur. La base de données de la progression a été créée en Europe de l'Ouest. <a href="https://www.cloudflare.com/privacypolicy/">Politique de Cloudflare</a>.
+</li></ul>
+<p>Notre serveur voit l'adresse IP au moment de la connexion, pour arrêter ceux qui envoient beaucoup trop de demandes. Nous ne l'enregistrons pas.</p>
+<p><strong>Comment sont-elles protégées ?</strong> Elles circulent chiffrées : une personne qui les intercepterait en route ne pourrait pas les lire. Et notre serveur ne donne la progression qu'à une personne connectée au même compte.</p>
+<h2>Combien de temps ?</h2>
+<ul>
+<li><strong>Version de test (Alpha) :</strong> la progression enregistrée sur le serveur de test est effacée au lancement du jeu.
+</li>
+<li><strong>Progression sur notre serveur :</strong> jusqu'à ce que vous la supprimiez. Elle reste ensuite 7 jours dans une copie de secours chez Cloudflare, puis disparaît.
+</li>
+<li><strong>Informations de connexion :</strong> jusqu'à la suppression du compte. Google les retire alors, de ses copies de secours aussi, sous 180 jours. Les adresses IP enregistrées restent quelques semaines.
+</li>
+<li><strong>Marque de suppression :</strong> elle reste après la suppression, sans limite de durée. Elle contient l'identifiant du compte, la date de la dernière suppression, le nombre de suppressions, un compteur des sauvegardes et suppressions, le jour de la dernière sauvegarde et le nombre de sauvegardes ce jour-là. Ni nom, ni e-mail, ni progression. Elle empêche un ancien téléphone de renvoyer ce que vous avez supprimé, et protège le serveur d'un excès de demandes.
+</li>
+<li><strong>Rapports de panne :</strong> 90 jours, puis Google commence à les supprimer.
+</li>
+<li><strong>Identifiant d'installation :</strong> jusqu'à ce que nous demandions à Google de le supprimer, puis retrait sous 180 jours.
+</li>
+<li><strong>Statistiques :</strong> les détails restent 2 mois. Des totaux qui ne concernent aucun joueur en particulier peuvent rester ensuite.
+</li>
+<li><strong>Sur votre téléphone :</strong> jusqu'à ce que vous supprimiez vos données ou l'application. Si vous jouez en invité et que l'application vous a averti à l'entrée, votre progression peut être effacée après plus de 30 jours d'absence.
+</li></ul>
+<h2 id="supprimer">Supprimer votre compte QuizzLek et ses données</h2>
+<p>Nous supprimons seulement votre compte QuizzLek. Votre compte Google n'est pas touché.</p>
+<h3>Dans l'application</h3>
+<ol>
+<li>Ouvrez les paramètres, puis « الخصوصية » (Confidentialité).
+</li>
+<li>Touchez « احذف بياناتي » (Supprimer mes données ; en darija « امسح بياناتي »).
+</li>
+<li>Si vous êtes connecté avec Google, confirmez avec le même compte. Il faut Internet.
+</li></ol>
+<p>Si vous êtes connecté à votre compte, votre progression est supprimée de notre serveur, votre compte de Firebase et vos données du téléphone. Si vous vous êtes déconnecté, le bouton n'efface que ce qui est sur le téléphone : reconnectez-vous d'abord, ou demandez la suppression par e-mail. Si la suppression échoue, l'application vous le dit pour que vous réessayiez.</p>
+<p>Si vous avez essayé une autre version de test du jeu avec le même compte, demandez plutôt la suppression par e-mail : chaque version a son serveur, et le bouton n'atteint que celui de la vôtre.</p>
+<h3>Sans l'application, par e-mail</h3>
+<p>Vous n'avez besoin ni de l'application, ni de la réinstaller.</p>
+<ol>
+<li>Écrivez à <a href="mailto:3labalekofficiel@gmail.com?subject=QuizzLek%20-%20Delete%20account">3labalekofficiel@gmail.com</a> <strong>depuis l'adresse du compte Google avec lequel vous jouez</strong>. Objet : « QuizzLek - Delete account ».
+</li>
+<li>Nous envoyons une confirmation à cette même adresse. Répondez-y, pour que personne d'autre ne supprime votre compte.
+</li>
+<li>Nous supprimons le compte sous 30 jours après votre réponse, et nous vous prévenons.
+</li></ol>
+<p>Nous ne vous demanderons ni mot de passe, ni pièce d'identité. Ne les envoyez à personne.</p>
+<p><strong>Supprimer seulement la progression ?</strong> Dites-le dans votre message : nous gardons les informations de connexion.</p>
+<h3>Ce qui est supprimé, ce qui reste</h3>
+<ul>
+<li><strong>Supprimé :</strong> les informations de connexion et toute la copie de la progression : nom, pseudo, wilaya, façon de vous parler et le reste.
+</li>
+<li><strong>Conservé :</strong> la marque de suppression, et les copies de secours pour les durées indiquées plus haut.
+</li>
+<li><strong>Introuvable pour nous :</strong> les rapports de panne et statistiques déjà envoyés. Ils ne sont pas liés à votre compte, donc nous ne savons pas lesquels sont les vôtres. Ils disparaissent à la fin de leur durée.
+</li>
+<li><strong>Si vous demandez par e-mail :</strong> c'est à vous d'effacer ce qui est sur le téléphone, en désinstallant l'application ou avec « احذف بياناتي ».
+</li></ul>
+<h2>Vos droits</h2>
+<p>Vous pouvez demander à la même adresse à voir, corriger ou supprimer les données de votre compte.</p>
+<h2>Ce que l'application demande à votre téléphone</h2>
+<ul>
+<li><strong>Internet :</strong> pour les services décrits plus haut.
+</li>
+<li><strong>Notifications :</strong> pour les rappels. Vous pouvez les refuser ou les couper à tout moment.
+</li>
+<li><strong>Agir au démarrage du téléphone :</strong> pour remettre les rappels en place.
+</li>
+<li><strong>Vibreur :</strong> pour les réactions pendant le jeu.
+</li></ul>
+<h2>Âge</h2>
+<p>L'application s'adresse aux personnes de 13 ans et plus.</p>
+<h2>Si quelque chose change</h2>
+<p>Avant d'ajouter le jeu en ligne, un classement, des publicités ou des achats, nous mettrons cette page à jour.</p>
+<h2>Une question ?</h2>
+<p>Écrivez à IBRGSX : <a href="mailto:3labalekofficiel@gmail.com">3labalekofficiel@gmail.com</a></p>
 </section>
 </body>
 </html>
